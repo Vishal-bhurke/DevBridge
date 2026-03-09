@@ -1,0 +1,22 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+```
+Save it (`Ctrl+S`).
+
+---
+
+**Command 6 — Create the .gitignore file:**
+
+In Windsurf, right-click `devbridge` → **New File** → name it `.gitignore`
+
+Paste this inside:
+```
+node_modules
+.env
+.env.local
+dist
+out
+.DS_Store
+*.log
+.claude
